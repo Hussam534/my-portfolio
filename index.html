@@ -1,0 +1,601 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GASOAH</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <i class="fas fa-code logo-icon"></i>
+                <span>HOS</span>
+            </a>
+            
+            <nav class="desktop-nav">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+    
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-menu-close" id="mobileMenuClose">
+            <i class="fas fa-times"></i>
+        </button>
+        
+        <nav class="mobile-nav">
+            <a href="#hero" class="mobile-nav-link">Home</a>
+            <a href="#about" class="mobile-nav-link">About</a>
+            <a href="#projects" class="mobile-nav-link">Projects</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+        </nav>
+    </div>
+    
+    <section class="hero-section" id="hero">
+        <canvas id="canvas"></canvas>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">HUSSAM HASSAN TAHA</h1>
+            <h2 class="hero-subtitle">FullStack Web Devloper</h2>
+            <p class="hero-description">
+                Specializing in design and build the visual and interactive elements of websites and applications that users engage with directly.
+            </p>
+            
+            <a href="#projects" class="cta-button">
+                <i class="fas fa-play"></i> View Projects
+            </a>
+            
+            <div class="tech-icons">
+                <div class="tech-icon"><i class="fab fa-react"></i></div>
+                <div class="tech-icon"><i class="fab fa-vuejs"></i></div>
+                <div class="tech-icon"><i class="fab fa-js-square"></i></div>
+                <div class="tech-icon"><i class="fab fa-node-js"></i></div>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="150">0</span>
+                    <span class="stat-label">Projects</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="98">0</span>
+                    <span class="stat-label">Satisfaction</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="10">0</span>
+                    <span class="stat-label">Years</span>
+                </div>
+            </div>
+        </div>
+        
+        <a href="#about" class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+    
+    <section class="section section-light" id="about">
+        <div class="container">
+            <h2 class="section-title fade-in">About Me</h2>
+            <p class="section-subtitle fade-in">A passionate developer with expertise in modern web technologies and innovative solutions</p>
+            
+            <div class="about-content">
+                <div class="about-grid">
+                    <div class="about-card fade-in">
+                        <h3>Professional Background</h3>
+                        <p>With over 10 years of experience in software development, I specialize in creating scalable web applications and digital solutions. My expertise spans across full-stack development, cloud architecture, and modern JavaScript frameworks.</p>
+                        <p>I believe in writing clean, efficient code and creating systems that are both powerful and maintainable. My approach combines technical excellence with strategic thinking to deliver solutions that drive real business results.</p>
+                        
+                        <div class="skills-container">
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">JavaScript / TypeScript</span>
+                                    <span class="skill-percentage">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress js-progress" data-width="95"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">React & Vue.js</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress react-progress" data-width="90"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Node.js & Backend</span>
+                                    <span class="skill-percentage">92%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress node-progress" data-width="92"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-card fade-in">
+                        <h3>Experience & Education</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-date">2023 - Present</div>
+                                <h4 class="timeline-title">A lecturer for teaching programming & Senior Web Developer </h4>
+                                <p class="timeline-description">Leading development teams As a Part Time and I teach programming to people aged 8 to 30 at several private centers.</p>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-date">2021 - 2023</div>
+                                <h4 class="timeline-title">Senior Web Developer</h4>
+                                <p class="timeline-description">Developed responsive web applications using modern frameworks and collaborated with UX teams.</p>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-date">2017 - 2021</div>
+                                <h4 class="timeline-title">Full Stack Web Developer</h4>
+                                <p class="timeline-description">Built and maintained websites and applications, gaining expertise in full-stack development.</p>
+                            </div>
+                        </div>
+                        
+                        <div style="margin-top: 2rem;">
+                            <h4>Certifications</h4>
+                            <p style="margin-top: 0.5rem; color: #aaa;">&#8226; One Million Arab Coders Initiative From UDACITY &#8226; Web Development Challanger Track From Ministry Of Communications and IT &#8226; Connect - Intro To Programming From UDACITY &#8226; Three Months Freelance Training Program From iTida</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="section section-dark" id="projects">
+        <div class="container">
+            <h2 class="section-title fade-in">Featured Projects</h2>
+            <p class="section-subtitle fade-in">A selection of my recent work showcasing technical excellence and innovative solutions</p>
+            
+            <div class="projects-grid">
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <div class="project-icon-container">
+                            <i class="fas fa-chart-line project-icon"></i>
+                        </div>
+                   
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Delta Life Insurance System</h3>
+                        <p class="project-description">A comprehensive business intelligence platform with real-time data visualization, advanced analytics, and custom reporting features for enterprise clients.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">D3.js</span>
+                            <span class="tech-tag">Node.js</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="#" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
+                            <div class="project-stats">
+                                <span class="project-stat"><i class="fas fa-code"></i> 15K</span>
+                                <span class="project-stat"><i class="fas fa-users"></i> 5K+</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <div class="project-icon-container">
+                            <i class="fas fa-shopping-cart project-icon"></i>
+                        </div>
+                     
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Modern E-Commerce Platform</h3>
+                        <p class="project-description">A scalable online shopping platform with advanced product management, payment integration, inventory tracking, and personalized recommendations.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Redis</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="#" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
+                            <div class="project-stats">
+                                <span class="project-stat"><i class="fas fa-shopping-cart"></i> 10K+</span>
+                                <span class="project-stat"><i class="fas fa-star"></i> 4.9</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <div class="project-icon-container">
+                            <i class="fas fa-shopping-cart project-icon"></i>
+
+                        </div>
+                   
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">HRMS (Human Resources Management System)</h3>
+                        <p class="project-description">HRMS (Human Resources Management System) project In Petroleum Sector at (Burg ElArab – Petrosilah) Petroleum Company.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">GraphQL</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">AWS</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="#" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
+                            <div class="project-stats">
+                                <span class="project-stat"><i class="fas fa-download"></i> 50K+</span>
+                                <span class="project-stat"><i class="fas fa-heart"></i> 95%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                 <div class="project-card fade-in">
+                    <div class="project-header">
+                        <div class="project-icon-container">
+                            <i class="fas fa-shopping-cart project-icon"></i>
+                        </div>
+                     
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Application HR For Civil Status</h3>
+                        <p class="project-description">A scalable online shopping platform with advanced product management, payment integration, inventory tracking, and personalized recommendations.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Redis</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="#" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
+                            <div class="project-stats">
+                                <span class="project-stat"><i class="fas fa-shopping-cart"></i> 10K+</span>
+                                <span class="project-stat"><i class="fas fa-star"></i> 4.9</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                 <div class="project-card fade-in">
+                    <div class="project-header">
+                        <div class="project-icon-container">
+                            <i class="fas fa-shopping-cart project-icon"></i>
+                        </div>
+                        
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Attendance For Ministry of Affairs</h3>
+                        <p class="project-description">A scalable online shopping platform with advanced product management, payment integration, inventory tracking, and personalized recommendations.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">MVC</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">bootstrap</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="#" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
+                            <div class="project-stats">
+                                <span class="project-stat"><i class="fas fa-shopping-cart"></i> 10K+</span>
+                                <span class="project-stat"><i class="fas fa-star"></i> 4.9</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                 <div class="project-card fade-in">
+                    <div class="project-header">
+                        <div class="project-icon-container">
+                            <i class="fas fa-chart-line project-icon"></i>
+                        </div>
+                         
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Worker Attendance for General Authority for Insurance</h3>
+                        <p class="project-description">A scalable online shopping platform with advanced product management, payment integration, inventory tracking, and personalized recommendations.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">MVC Core</span>
+                            <span class="tech-tag">API Js</span>
+                            <span class="tech-tag">Jq</span>
+                            <span class="tech-tag">Web Service</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="#" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
+                            <div class="project-stats">
+                                <span class="project-stat"><i class="fas fa-shopping-cart"></i> 10K+</span>
+                                <span class="project-stat"><i class="fas fa-star"></i> 4.9</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="section section-light" id="contact">
+        <div class="container">
+            <h2 class="section-title fade-in">Get In Touch</h2>
+            <p class="section-subtitle fade-in">Have a project in mind? Let's discuss how we can work together</p>
+            
+            <div class="contact-content">
+                <div class="contact-info fade-in">
+                    <h3>Let's Build Something Amazing</h3>
+                    <p>I'm available for freelance projects and select full-time opportunities. Whether you need a complete application or technical consultation, I'm here to help bring your vision to life.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>iamhussam184@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <p>+02 (011) 4033-2337</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Location</h4>
+                                <p>Egypt</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form fade-in">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Full Name</label>
+                            <input type="text" id="name" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email Address</label>
+                            <input type="email" id="email" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="message">Message</label>
+                            <textarea id="message" class="form-input" required placeholder="Tell me about your project..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Developer Portfolio</h3>
+                    <p style="color: #aaa; margin-top: 1rem;">Creating innovative digital solutions with precision and expertise.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="#hero" class="footer-link">Home</a>
+                        <a href="#about" class="footer-link">About</a>
+                        <a href="#projects" class="footer-link">Projects</a>
+                        <a href="#contact" class="footer-link">Contact</a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Web Development</a>
+                        <a href="#" class="footer-link">Mobile Apps</a>
+                        <a href="#" class="footer-link">Consulting</a>
+                        <a href="#" class="footer-link">Architecture</a>
+                    </div>
+                </div>
+               
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <div class="footer-links">
+                        <a href="mailto:iamhussam184@gmail.com" class="footer-link">iamhussam184@gmail.com</a>
+                        <a href="tel:++02 (010) 9814-3192" class="footer-link">+02 (011) 4033-2337</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Advanced Developer Portfolio. All rights reserved.</p>
+                <div class="developer-credit">
+                    <p>Developed by <a href="#" target="_blank">GASOAH</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+<script type="module">
+  
+        import TubesCursor from "https://cdn.jsdelivr.net/npm/threejs-components@0.0.19/build/cursors/tubes1.min.js"
+
+        const app = TubesCursor(document.getElementById('canvas'), {
+            tubes: {
+                colors: ["#ffffff", "#d0d0d0", "#a0a0a0", "#808080"],
+                lights: {
+                    intensity: 100,
+                    colors: ["#ffffff", "#e0e0e0", "#c0c0c0"]
+                }
+            }
+        })
+
+        document.getElementById('canvas').style.backgroundColor = 'transparent';
+        
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileMenuClose = document.getElementById('mobileMenuClose');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+            mobileMenu.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+        
+        mobileMenuClose.addEventListener('click', function() {
+            mobileMenu.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+        
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+        });
+        
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for your message! I will get back to you soon.');
+                contactForm.reset();
+            });
+        }
+        
+        const fadeElements = document.querySelectorAll('.fade-in');
+        const progressBars = document.querySelectorAll('.skill-progress');
+        const statNumbers = document.querySelectorAll('.stat-number');
+        
+        function checkScroll() {
+            fadeElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (elementTop < windowHeight - 100) {
+                    element.classList.add('visible');
+                }
+            });
+            
+            progressBars.forEach(bar => {
+                const barTop = bar.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (barTop < windowHeight - 100 && !bar.classList.contains('animated')) {
+                    bar.classList.add('animated');
+                    const width = bar.getAttribute('data-width');
+                    bar.style.width = width + '%';
+                }
+            });
+            
+            statNumbers.forEach(number => {
+                const numberTop = number.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (numberTop < windowHeight - 100 && !number.classList.contains('animated')) {
+                    animateCountUp(number);
+                }
+            });
+        }
+        
+        function animateCountUp(element) {
+            element.classList.add('animated');
+            const target = parseInt(element.getAttribute('data-count'));
+            const suffix = element.textContent.includes('+') ? '+' : element.textContent.includes('%') ? '%' : '';
+            
+            let count = 0;
+            const duration = 1500;
+            const increment = target / (duration / 16);
+            
+            function updateCount() {
+                count += increment;
+                if (count < target) {
+                    element.textContent = Math.floor(count) + suffix;
+                    requestAnimationFrame(updateCount);
+                } else {
+                    element.textContent = target + suffix;
+                    element.classList.add('stat-number-pulse');
+                }
+            }
+            
+            updateCount();
+        }
+        
+        checkScroll();
+        
+        window.addEventListener('scroll', checkScroll);
+        
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+        
+        function animateProgressBars() {
+            progressBars.forEach(bar => {
+                const width = bar.getAttribute('data-width');
+                bar.style.width = width + '%';
+            });
+        }
+        
+        setTimeout(animateProgressBars, 500);
+        
+        setTimeout(() => {
+            statNumbers.forEach(number => {
+                if (!number.classList.contains('animated')) {
+                    const target = parseInt(number.getAttribute('data-count'));
+                    const suffix = number.textContent.includes('+') ? '+' : number.textContent.includes('%') ? '%' : '';
+                    number.textContent = target + suffix;
+                    number.classList.add('stat-number-pulse');
+                }
+            });
+        }, 1000);
+</script>
+</body>
+</html>
